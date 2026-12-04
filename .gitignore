@@ -1,0 +1,63 @@
+# =====================================================================
+# A05 - required deliverables (always tracked, never ignore):
+#   clean.csv, excluded.csv, summary.json        (Bai 1 outputs)
+#   clean_orders.py, starter_v1.py, starter_v2.py (source v1, v2)
+#   tests/                                       (automated tests)
+#   README.md, REPORT.md                         (run guide, results,
+#                                                 assumptions, AI usage,
+#                                                 verification)
+#   orders.csv, report.txt, sample_v1.json, sample_v2.json
+#                                                (inputs needed to rerun)
+# =====================================================================
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Type checkers and linters
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and credentials (do not submit confidential data)
+.env
+.env.*
+*.pem
+*.key
+
+# Problem statement files (excluded from public repo)
+*.docx
+~$*
+DE_BAI.docx
+DE_BAI.md
+
+# Scratch outputs from manual runs into other directories
+out/
+output/
+tmp/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+
+
